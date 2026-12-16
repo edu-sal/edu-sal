@@ -16,11 +16,11 @@ I’d like to connect with production planners, inventory managers, data analyst
 
 **Curfimex S.A. de C.V. · León, Guanajuato, Mexico · May 2026 - Aug 2026**
 
-- Designed Costos, a Python and Dash dashboard that compares monthly leather manufacturing costs across Curfimex’s tanning and retanning plants.
-- Compared cost per kilogram by customer and batch, separating variable costs from allocated fixed costs.
-- Verified calculations against original Excel records and refined prompts for Codex, the primary coding assistant.
-- Analyzed all recorded tanning costs, including water, electricity and chemicals, using Pareto (80/20) charts in Plotly. Tracked increases in chemical spending and presented cost comparisons to stakeholders.
-- Prepare and deliver monthly Excel reports on utility costs for both plants as a follow-up to the internship. Use dashboard data to flag partial months when comparing water, electricity and ice costs.
+- Designed Costos, a Python and Dash dashboard for comparing monthly manufacturing costs.
+- Compared total spending and cost per kilogram across production batches.
+- Verified dashboard calculations and refined prompts for Codex, the primary coding assistant.
+- Analyzed manufacturing costs with Pareto (80/20) charts in Plotly and presented findings to stakeholders.
+- Prepare and deliver monthly Excel reports as a follow-up to the internship.
 
 ### How I check the numbers
 
@@ -74,7 +74,7 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 ## Skills and interests
 
 - **Technical skills** — Python, R, SQL, machine learning, deep learning, neural networks and database design
-- **Tools** — VS Code, Excel, Jupyter, Git, GitHub, SQLite, pandas, NumPy, PyTorch, Dash, Plotly, Matplotlib, Codex
+- **Tools** — VS Code, Excel, Jupyter, Git, GitHub, SQLite, DB Browser for SQLite, pandas, NumPy, scikit-learn, PyTorch, Dash, Plotly, Matplotlib, Codex
 - **Methods** — Data cleaning, data preprocessing, feature engineering, data mining, visualization, exploratory data analysis (EDA), statistical analysis and Pareto analysis (80/20). Supervised learning, unsupervised learning, semi-supervised learning, clustering, dimensionality reduction, cross-validation, model evaluation metrics and constrained optimization. Generative AI (GANs and VAEs), prompt engineering, chain-of-thought prompting and output verification.
 - **Interests** — Production systems, inventory management, constrained optimization and anomaly detection
 
@@ -82,7 +82,9 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pandas/pandas-original.svg" width="32" height="32" alt="pandas" title="pandas">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" alt="scikit-learn" title="scikit-learn">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pytorch/pytorch-original.svg" width="32" height="32" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/matplotlib/matplotlib-original.svg" width="32" height="32" alt="Matplotlib" title="Matplotlib">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/jupyter/jupyter-original.svg" width="32" height="32" alt="Jupyter" title="Jupyter">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git">
