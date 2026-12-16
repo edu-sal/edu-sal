@@ -1,90 +1,89 @@
-# Hi, I'm Eduardo
+# Hi, I’m Eduardo Salgado-Liceaga.
 
-I'm a Statistics senior at American University, graduating in May 2027, with a focus in Applied Statistics and a Mathematics minor. I enjoy turning Excel records, PDF reports, and research results into comparisons I can explain clearly.
+I’m a senior studying statistics at American University, specializing in applied statistics and minoring in mathematics.
 
-My work combines data analysis, substantial AI assistance for coding, and checking outputs in context. My part is to frame questions, supply data and business context, refine prompts, and interpret results. I work mainly with Python, Excel, pandas, Dash, and Plotly, and I'm eager to keep learning alongside a team.
+I use Python, R, SQL and Excel for data analysis and visualization. I’ve designed dashboards and presented findings to project teams.
 
-[Résumé (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Email](mailto:eddy9202003@gmail.com)
+In my undergraduate research, I study how bias in decision systems affects evaluation metrics and whether constrained optimization can reduce that bias while maintaining similar performance.
 
-[Research](#research-with-dr-zois-boukouvalas) · [Academic foundations](#academic-foundations) · [Costos](#costos) · [FoodBridge](#foodbridge) · [Experience](#experience)
+I’d like to connect with production planners, inventory managers, data analysts, and operations research analysts. I’m especially interested in how they spot unusual patterns in their data and decide what to produce when capacity is limited.
 
-## Research with Dr. Zois Boukouvalas
+[Costos demo](https://github.com/edu-sal/costos-dashboard) · [Interactive CV](https://github.com/edu-sal/interactive-cv-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
 
-**American University — Department of Mathematics and Statistics**  
-**Undergraduate Research Assistant (Part-Time)** · May 2026 - Aug 2026
+## Costos · Manufacturing cost analysis
 
-Faculty mentor: [Dr. Zois Boukouvalas](https://www.american.edu/cas/mathstat/faculty/), Graduate Director of AU's MS in Data Science and MS in Artificial Intelligence programs.
+### Data Science Intern
 
-- Adapted a PyTorch logistic matrix-factorization recommender using MovieLens 100K with AI as the primary coding assistant; documented the model and evaluation in Jupyter.
-- Compared ranking quality, recommendation popularity, and catalog coverage across five random seeds, evaluating a post-training popularity adjustment against the baseline.
-- Reviewed research literature and discussed experimental methods, findings, and limitations with faculty mentor.
+**Curfimex S.A. de C.V. · León, Guanajuato, Mexico · May 2026 - Aug 2026**
 
-The completed experiment adjusted recommendation scores after training. Across five paired seeds, average recommendation popularity fell by about 23%, while about 99% of baseline NDCG@10 ranking quality was retained. These are offline MovieLens results. My DATA-442 extension proposes adding a popularity penalty during training; that experiment is still proposed.
+- Designed Costos, a Python and Dash dashboard that compares monthly leather manufacturing costs across Curfimex’s tanning and retanning plants.
+- Compared cost per kilogram by customer and batch, separating variable costs from allocated fixed costs.
+- Verified calculations against original Excel records and refined prompts for Codex, the primary coding assistant.
+- Analyzed all recorded tanning costs, including water, electricity and chemicals, using Pareto (80/20) charts in Plotly. Tracked increases in chemical spending and presented cost comparisons to stakeholders.
+- Prepare and deliver monthly Excel reports on utility costs for both plants as a follow-up to the internship. Use dashboard data to flag partial months when comparing water, electricity and ice costs.
 
-## Academic foundations
+### How I check the numbers
 
-My completed Introduction to Data Mining coursework supports the Advanced Machine Learning course I'm taking now. These are academic foundations I use to reason about models and check results.
+I use Codex to help write code. I want to be able to sit down with someone, open a spreadsheet and explain exactly where a number came from.
 
-- **Mathematics and statistics:** Linear Algebra, Numerical Linear Algebra, Probability Theory, Multivariate Calculus, Mathematical Statistics, and Regression. Most of this preparation is theoretical.
-- **Preparing and evaluating models:** Preprocessing, feature engineering, cross-validation, model selection, and classification/regression metrics. The focus is on avoiding data leakage and explaining the bias-variance tradeoff.
-- **Machine-learning methods studied:** Ridge, LASSO, and elastic-net regularization; PCA and dimensionality reduction; kernel methods, support vector machines, and support vector regression. My coursework also includes neural networks and deep learning.
-- **Advanced ML topics:** Sparsity-aware learning and latent-variable methods (ICA, CCA, and IVA), including their assumptions and limitations. These are topics I've studied in coursework.
-- **Computing and data:** Big Data Computing, Database Design, and SQL. My R and Apache Spark experience comes from coursework and class exercises.
-- **Optimization:** I have applied selected ideas through non-convex matrix-factorization research with Zois, including gradient-based training, regularization, and model evaluation. Constrained optimization and Lagrange multipliers are part of my theoretical study.
+Try it with the [synthetic demo](https://github.com/edu-sal/costos-dashboard). Pick one of the 72 fictional batches and export the records to Excel. If a batch appears on three expense lines, the [calculation](https://github.com/edu-sal/costos-dashboard/blob/main/analysis.py) adds all three expenses but counts the weight once. The [tests](https://github.com/edu-sal/costos-dashboard/blob/main/tests/test_analysis.py) show how to check it by hand.
 
-<a id="take-a-look-at-costos"></a>
+[![Costos dashboard with synthetic monthly spending and cost per kilogram](https://raw.githubusercontent.com/edu-sal/costos-dashboard/main/assets/screenshots/overview.png)](https://github.com/edu-sal/costos-dashboard)
 
-## Costos
+## Education
 
-**[Explore the demo repository →](https://github.com/edu-sal/costos-dashboard)**
+American University, College of Arts and Sciences · Expected May 2027
 
-A public demo adapted from my Curfimex internship: compare monthly costs across customers and batches, explore the largest material costs, and download Excel summaries. I used Codex as the primary coding assistant, supplied context about the records and cost categories, refined prompts, and checked the resulting tables and charts.
+Bachelor of Science in Statistics · Applied Statistics specialization, Mathematics minor · GPA 3.91
 
-**The demo and screenshot use synthetic data. Company records stay private.**
+**Selected coursework** · Introduction to Data Mining, Advanced Machine Learning, Neural Networks and Deep Learning, Database and AI, Numerical Linear Algebra, Introduction to Mathematical Statistics and Introduction to Stochastic Processes.
 
-<a href="https://github.com/edu-sal/costos-dashboard">
-  <img src="https://raw.githubusercontent.com/edu-sal/costos-dashboard/main/assets/screenshots/overview.png" alt="Costos monthly cost overview using synthetic data" width="640">
-</a>
+## Research and project experience
 
-<a id="foodbridge-working-with-a-team"></a>
+### Undergraduate Project in Production Planning
 
-## FoodBridge
+**American University, Kogod School of Business · Department of Information Technology and Analytics · Jan 2027**
 
-**George Hacks Hackathon**  
-**Business & Presentation Contributor** · Apr 2026
+- Developed a proposal to compare three packaging schedules for three products sharing one line. The study would assess how packaging orders early affects delivery delays and inventory costs.
+- Defined how SQL would flag orders outside scheduled time windows and weeks when demand exceeds capacity. A vector database would use semantic similarity to find notes about related delays.
 
-- Collaborated with software engineering students on FoodBridge, an AI-powered meal-planning prototype, using AI tools to help refine its business concept and presentation.
-- Presented FoodBridge with the team; the team placed 1st in the hackathon's UN/FAO track.
+[Manufacturing dataset](https://data.mendeley.com/datasets/wt4s58xwj3/4) · 50 weeks of demand and capacity data
 
-The repository shows the team's application. My contribution focused on the business concept and presentation.
+### Undergraduate Research Assistant (Summer 2026) and Independent Research
 
-[Team repository](https://github.com/damianleng/food-bridge) · [Hackathon submission](https://devpost.com/software/food-bridge-isqzu0)
+**American University, Department of Mathematics and Statistics · May 2026 - Present**
 
-<a id="internship-experience"></a>
+- Formulated a constrained optimization problem to reduce popularity bias in movie recommendations while maintaining a minimum level of ranking quality.
+- Evaluated top-10 movie rankings against a baseline on a separate test set after using validation data to select the model’s hyperparameters.
 
-## Experience
+### FoodBridge, George Hacks at George Washington University
 
-### Curfimex S.A. de C.V.
+**Business and Presentation Contributor · Apr 2026**
 
-**Data Scientist Intern (Full-Time, Unpaid)** · May 2026 - Aug 2026
+- Collaborated with two software engineering teammates on the concept and pitch for an AI-assisted meal planner.
+- Presented FoodBridge and answered judges’ questions about grocery prices and multiple users. Our team earned the United Nations & FAO Problem Statement Winner award.
 
-- Organized and checked Excel cost records for Curfimex's tanning and leather-processing operations, using company context to identify batches, customers, and materials.
-- Developed Python, Dash, and Plotly dashboards with Codex as the primary coding assistant, refining prompts to compare monthly costs, cost per kilogram, and variable and allocated fixed costs.
-- Compared outputs with source records and prepared Pareto (80/20) charts and Excel summaries of chemical costs, adjustments, and water and ice use in tanning.
+[FoodBridge submission](https://devpost.com/software/food-bridge-isqzu0) · [Team repository](https://github.com/damianleng/food-bridge)
 
-### FinEx Concierge Solutions, LLC
+### Goldman Sachs Case Competition
 
-**Data Analyst Intern (Part-Time, Unpaid)** · May 2025 - Aug 2025
+**Team Lead (Student Case Competition) · Apr 2026**
 
-- Extracted and organized data from ABCA PDF reports for a brief cannabis market research project.
-- Created Python dashboards and Excel summaries with Codex as the primary coding assistant, refining prompts around research questions and reported figures.
-- Communicated market research findings to the project team through charts and presentation slides.
+- Led a five-person team evaluating funding options for a fictional university endowment. Helped the team agree on a plan within budget and presented it to judges, including Goldman Sachs employees.
 
-### Goldman Sachs Case Competition - American University
+## Skills and interests
 
-**Team Lead (Student Case Competition)** · Apr 2026
+- **Technical skills** — Python, R, SQL, machine learning, deep learning, neural networks and database design
+- **Tools** — VS Code, Excel, Jupyter, Git, GitHub, SQLite, pandas, NumPy, PyTorch, Dash, Plotly, Matplotlib, Codex
+- **Methods** — Data cleaning, data preprocessing, feature engineering, data mining, visualization, exploratory data analysis (EDA), statistical analysis and Pareto analysis (80/20). Supervised learning, unsupervised learning, semi-supervised learning, clustering, dimensionality reduction, cross-validation, model evaluation metrics and constrained optimization. Generative AI (GANs and VAEs), prompt engineering, chain-of-thought prompting and output verification.
+- **Interests** — Production systems, inventory management, constrained optimization and anomaly detection
 
-- Led a five-person team in a student case competition about a fictional university's endowment and funding needs.
-- Compared options with teammates against the case's budget and restrictions; presented findings and recommendations.
-
-[Résumé (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf) · [Interactive CV app's code](https://github.com/edu-sal/interactive-cv-dashboard)
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pandas/pandas-original.svg" width="32" height="32" alt="pandas" title="pandas">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pytorch/pytorch-original.svg" width="32" height="32" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/jupyter/jupyter-original.svg" width="32" height="32" alt="Jupyter" title="Jupyter">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git">
+</p>
