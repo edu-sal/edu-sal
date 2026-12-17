@@ -2,9 +2,9 @@
 
 Statistics Senior at American University | Python & SQL | Data Analysis & AI-Assisted Coding
 
-I enjoy using Python and applied statistics to understand why some data points don’t fit the pattern. That’s what draws me to anomaly detection.
+I enjoy combining Python, SQL and AI with applied statistics and applied mathematics to understand why some data points don’t fit the pattern. That curiosity draws me to manufacturing and production systems.
 
-I plan to pursue a master’s in industrial engineering and want to learn more about production planning and inventory management.
+I plan to pursue a master’s in industrial engineering and want to learn how to apply these skills to production planning and inventory management.
 
 [Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_resume.pdf)
 
