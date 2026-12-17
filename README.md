@@ -1,10 +1,10 @@
 # Eduardo Salgado-Liceaga
 
-I enjoy using Python to explore data. When something doesn’t fit the pattern, I want to understand why. That’s what draws me to anomaly detection.
+Statistics Senior at American University | Python & SQL | Data Analysis & AI-Assisted Coding
 
-I study statistics at American University, with a focus on applied statistics and a minor in mathematics.
+I enjoy using Python and applied statistics to understand why some data points don’t fit the pattern. That’s what draws me to anomaly detection.
 
-I plan to pursue a master’s in industrial engineering. I’m looking for roles in production planning and inventory management.
+I plan to pursue a master’s in industrial engineering and want to learn more about production planning and inventory management.
 
 [Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_resume.pdf)
 
