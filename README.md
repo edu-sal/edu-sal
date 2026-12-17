@@ -1,14 +1,14 @@
 # Eduardo Salgado-Liceaga
 
-I use Python to build dashboards that help explain why manufacturing costs change. When monthly spending rises, I want to know whether we produced more, spent more per kilogram, or both.
+I use Python to build dashboards that explain changes in manufacturing costs. I’m working toward a career in production planning and inventory management.
 
-I specialize in applied statistics and minor in mathematics. I plan to pursue a master’s in industrial engineering and work in production planning or inventory management.
+When monthly spending went up, did we produce more, spend more per kilogram, or both? I built two dashboards with AI assistance to help teams at a tanning plant and a retanning plant answer that question.
 
-In my undergraduate research, I study how bias in decision systems affects evaluation metrics and whether constrained optimization can reduce that bias while maintaining similar performance.
+I specialize in applied statistics and minor in mathematics. In my undergraduate research, I study how bias in decision systems affects evaluation metrics and whether constrained optimization can reduce that bias while maintaining similar performance.
 
-I’m especially interested in anomaly detection. I’d love to hear from planners and analysts about how they spot unusual orders and decide when to change a production schedule.
+I plan to pursue a master’s in industrial engineering. I’d love to hear from planners and analysts who use anomaly detection to spot unusual orders and decide when to adjust a production schedule.
 
-[Costos demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
+[Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
 
 ## Manufacturing cost analysis
 
@@ -23,13 +23,19 @@ I’m especially interested in anomaly detection. I’d love to hear from planne
 - Analyzed customer-level financial adjustments for July and August. Traced 56% of tanning adjustment costs to three customers and 88% of the absolute value of retanning adjustments to one customer.
 - Presented heat maps, bar charts and donut charts to stakeholders at both plants. Demonstrated through Pareto analysis that 20% of tanning chemicals and 25% of retanning chemicals made up about 80% of each plant’s chemical costs.
 
+### Tanning dashboard
+
+I compare cost per kilogram across months and lots. A rise in chemical spending can reflect a higher price, greater use, or both. I check the quantity-weighted unit price alongside consumption per kilogram to tell those changes apart.
+
+### Retanning dashboard
+
+I compare loads by customer and lot, then use heat maps to find unusually large adjustments. I separate maintenance costs allocated to a load from purchases recorded that month so the two measures don’t get confused.
+
 ### How I check the numbers
 
 I use Codex to help write code. I want to be able to sit down with someone, open a spreadsheet and explain exactly where a number came from.
 
 Try it with the [synthetic demo](https://github.com/edu-sal/costos-dashboard). Pick one of the 72 fictional batches and export the records to Excel. If a batch appears on three expense lines, the [calculation](https://github.com/edu-sal/costos-dashboard/blob/main/analysis.py) adds all three expenses but counts the weight once. The [tests](https://github.com/edu-sal/costos-dashboard/blob/main/tests/test_analysis.py) show how to check it by hand.
-
-[![Costos dashboard with synthetic monthly spending and cost per kilogram](https://raw.githubusercontent.com/edu-sal/costos-dashboard/main/assets/screenshots/overview.png)](https://github.com/edu-sal/costos-dashboard)
 
 ## Education
 
@@ -41,11 +47,11 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 
 ## Research and project experience
 
-### AI Project in Production Planning
+### Undergraduate Research Assistant
 
-**American University, Kogod School of Business · Jan 2027**
+**American University, Kogod School of Business · Starts Jan 2027**
 
-- Proposed a study comparing packaging schedules for products on one line.
+- Proposed an AI project in production planning to compare packaging schedules for products on one line.
 - Specified SQL queries to assess line capacity, changeover times and batch sizes. Outlined how semantic search in a vector database could identify similar production delays.
 
 [Manufacturing dataset](https://data.mendeley.com/datasets/wt4s58xwj3/4)
