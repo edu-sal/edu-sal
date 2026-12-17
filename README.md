@@ -1,6 +1,6 @@
 # Eduardo Salgado-Liceaga
 
-Statistics Senior at American University | Python & SQL | Data Analysis & AI-Assisted Coding
+Statistics Senior at American University | Machine Learning & Constrained Optimization | Data Analysis & AI-Assisted Coding
 
 I enjoy combining Python, SQL and AI with applied statistics and applied mathematics to understand why some data points don’t fit the pattern. That curiosity draws me to manufacturing and production systems.
 
