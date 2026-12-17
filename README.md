@@ -1,26 +1,27 @@
-# Hi, I’m Eduardo Salgado-Liceaga.
+# Eduardo Salgado-Liceaga
 
-I’m a senior studying statistics at American University, specializing in applied statistics and minoring in mathematics.
+I use Python to build dashboards that help explain why manufacturing costs change. When monthly spending rises, I want to know whether we produced more, spent more per kilogram, or both.
 
-I use Python to analyze data and build dashboards. I’ve worked with machine learning and deep learning models. When I use AI to help write code, I check the results against the data I’m given.
+I specialize in applied statistics and minor in mathematics. I plan to pursue a master’s in industrial engineering and work in production planning or inventory management.
 
 In my undergraduate research, I study how bias in decision systems affects evaluation metrics and whether constrained optimization can reduce that bias while maintaining similar performance.
 
-I’d like to connect with production planners, inventory managers, data analysts, and operations research analysts. I’m especially interested in how they spot unusual patterns in their data and decide what to produce when capacity is limited.
+I’m especially interested in anomaly detection. I’d love to hear from planners and analysts about how they spot unusual orders and decide when to change a production schedule.
 
 [Costos demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
 
-## Costos · Manufacturing cost analysis
+## Manufacturing cost analysis
 
 ### Data Science Intern
 
 **Curfimex S.A. de C.V. · León, Guanajuato, Mexico · May 2026 - Aug 2026**
 
-- Designed Costos, a Python and Dash dashboard for comparing monthly manufacturing costs.
-- Compared total spending and cost per kilogram across production batches.
-- Verified dashboard calculations and refined prompts for Codex, the primary coding assistant.
-- Analyzed manufacturing costs with Pareto (80/20) charts in Plotly and presented findings to stakeholders.
-- Use Python to analyze monthly costs from Excel files the team provides and flag incomplete reporting periods.
+- Developed two AI-assisted Python apps with Dash and Plotly for the tanning and retanning plants. Built DMC MultiSelect filters to compare costs by customer and lot across about 225 tanning records and 60 retanning loads.
+- Identified chemicals and water as the main drivers of a 9% rise in tanning cost per kilogram from July to August. Prepared monthly Excel reports tracking ice and water use per kilogram, up 42% and 5%, respectively.
+- Reported a 14% rise in a chrome tanning agent’s unit price from May to August using quantity-weighted monthly averages. Calculated its share of tanning costs at 13% for July and August combined.
+- Quantified July–August declines per kg in tanning fixed costs (8%) and retanning maintenance allocations (15%).
+- Analyzed customer-level financial adjustments for July and August. Traced 56% of tanning adjustment costs to three customers and 88% of the absolute value of retanning adjustments to one customer.
+- Presented heat maps, bar charts and donut charts to stakeholders at both plants. Demonstrated through Pareto analysis that 20% of tanning chemicals and 25% of retanning chemicals made up about 80% of each plant’s chemical costs.
 
 ### How I check the numbers
 
@@ -44,24 +45,25 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 
 **American University, Kogod School of Business · Jan 2027**
 
-- Developed a proposal to compare three packaging schedules for three products sharing one line. The study would assess how packaging orders early affects delivery delays and inventory costs.
-- Defined how SQL would flag orders outside scheduled time windows and weeks when demand exceeds capacity. A vector database would use semantic similarity to find notes about related delays.
+- Proposed a study comparing packaging schedules for products on one line.
+- Specified SQL queries to assess line capacity, changeover times and batch sizes. Outlined how semantic search in a vector database could identify similar production delays.
 
-[Manufacturing dataset](https://data.mendeley.com/datasets/wt4s58xwj3/4) · 50 weeks of demand and capacity data
+[Manufacturing dataset](https://data.mendeley.com/datasets/wt4s58xwj3/4)
 
 ### Undergraduate Research Assistant
 
 **American University, Department of Mathematics and Statistics · May 2026 - Present**
 
-- Formulated a constrained optimization problem to reduce popularity bias in movie recommendations while maintaining a minimum level of ranking quality.
-- Evaluated top-10 movie rankings against a baseline on a separate test set after using validation data to select the model’s hyperparameters.
+- Investigate popularity bias in movie recommendations for 942 viewers by comparing how often films in each popularity decile appear in ranked lists.
+- Evaluate training penalties and post-training reranking across five matched runs. Use constrained optimization to reduce popularity bias with a target of retaining at least 99% of baseline ranking quality on validation data.
+- Assess changes in ranking quality and film exposure on test data using paired bootstrap confidence intervals. Apply an exploratory statistical test to compare viewer-level gains and losses in exposure to less popular films.
 
 ### FoodBridge, George Hacks at George Washington University
 
 **Business and Presentation Contributor · Apr 2026**
 
-- Collaborated with two software engineering teammates on the concept and pitch for an AI-assisted meal planner.
-- Presented FoodBridge and answered judges’ questions about grocery prices and multiple users. Our team earned the United Nations & FAO Problem Statement Winner award.
+- Refined the business concept for an AI-assisted meal planner with two software engineering teammates.
+- Addressed judges’ questions and clarified the business rationale for FoodBridge during the team pitch. Placed first in the United Nations & FAO track.
 
 [FoodBridge submission](https://devpost.com/software/food-bridge-isqzu0) · [Team repository](https://github.com/damianleng/food-bridge)
 
@@ -69,13 +71,13 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 
 **Team Lead (Student Case Competition) · Apr 2026**
 
-- Led a five-person team evaluating funding options for a fictional university endowment. Helped the team agree on a plan within budget and presented it to judges, including Goldman Sachs employees.
+- Led a five-person team in proposing an asset allocation for a fictional $2.4 billion university endowment. Built consensus on how to balance liquidity needs, return targets and ethical divestment requirements.
 
 ## Skills and interests
 
-- **Technical skills** — Python, R, SQL, machine learning, deep learning, neural networks and database design
-- **Tools** — VS Code, Excel, Jupyter, Git, GitHub, SQLite, DB Browser for SQLite, pandas, NumPy, scikit-learn, PyTorch, Dash, Plotly, Matplotlib, Codex
-- **Methods** — Data cleaning, data preprocessing, feature engineering, data mining, visualization, exploratory data analysis (EDA), statistical analysis and Pareto analysis (80/20). Supervised learning, unsupervised learning, semi-supervised learning, clustering, dimensionality reduction, cross-validation, model evaluation metrics and constrained optimization. Generative AI (GANs and VAEs), prompt engineering, chain-of-thought prompting and output verification.
+- **Programming languages** — Python, R, SQL
+- **Tools** — Plotly, DMC, Pandas, NumPy, Scikit-learn, PyTorch, Matplotlib, Excel, DB Browser for SQLite, VS Code, Jupyter, Git, GitHub
+- **Methods** — Supervised and unsupervised learning, deep learning, neural networks, cross-validation, dimensionality reduction and hyperparameter optimization
 - **Interests** — Production systems, inventory management, constrained optimization and anomaly detection
 
 <p>
