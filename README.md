@@ -19,7 +19,7 @@ I plan to pursue a master’s in industrial engineering and want to learn how to
 - Reported a 14% rise in a chrome tanning agent’s unit price from May to August using quantity-weighted monthly averages. Calculated its share of tanning costs at 13% for July and August combined.
 - Quantified July–August declines per kg in tanning fixed costs (8%) and retanning maintenance allocations (15%).
 - Analyzed customer-level financial adjustments for July and August. Traced 56% of tanning adjustment costs to three customers and 88% of the absolute value of retanning adjustments to one customer.
-- Presented heat maps, bar charts and donut charts to stakeholders at both plants. Demonstrated through Pareto analysis that 20% of tanning chemicals and 25% of retanning chemicals made up about 80% of each plant’s chemical costs.
+- Presented heat maps, bar charts, and pie charts to stakeholders at both plants. Demonstrated through Pareto analysis that 20% of tanning chemicals and 25% of retanning chemicals made up about 80% of each plant’s chemical costs.
 
 ### Tanning dashboard
 
