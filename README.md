@@ -51,8 +51,6 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 
 **American University, Kogod School of Business · Jan 2027 – Present**
 
-*January 2027 research plan*
-
 - Design an AI project in production planning to compare packaging schedules for products on one line.
 - Specify SQL queries to assess line capacity, changeover times and batch sizes. Outline how semantic search in a vector database can identify similar production delays.
 
