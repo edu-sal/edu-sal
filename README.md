@@ -1,12 +1,10 @@
 # Eduardo Salgado-Liceaga
 
-I built two Python dashboards to help manufacturing teams explain changes in cost per kilogram. I’m working toward a career in production planning and inventory management.
+I enjoy using Python and applied statistics to explain why manufacturing costs change. I’m looking for roles in production planning and inventory management where I can use anomaly detection to spot unusual demand.
 
-When monthly spending went up, did we produce more, spend more per kilogram, or both? I used AI to help write the code and checked the results against Excel records from the tanning and retanning plants.
+I’m completing a statistics degree with a minor in mathematics and plan to pursue a master’s in industrial engineering.
 
-I specialize in applied statistics and minor in mathematics. In my undergraduate research, I study how bias in decision systems affects evaluation metrics and whether constrained optimization can reduce that bias while maintaining similar performance.
-
-I plan to pursue a master’s in industrial engineering. I’d love to hear from planners and analysts who use anomaly detection to spot unusual orders and decide when to adjust a production schedule.
+During my internship, I built two dashboards and identified chemicals and water as the main drivers of a 9% rise in tanning cost per kilogram.
 
 [Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_resume.pdf)
 
