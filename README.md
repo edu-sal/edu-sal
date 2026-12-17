@@ -1,14 +1,14 @@
 # Eduardo Salgado-Liceaga
 
-I use Python to build dashboards that explain changes in manufacturing costs. I’m working toward a career in production planning and inventory management.
+I built two Python dashboards to help manufacturing teams explain changes in cost per kilogram. I’m working toward a career in production planning and inventory management.
 
-When monthly spending went up, did we produce more, spend more per kilogram, or both? I built two dashboards with AI assistance to help teams at a tanning plant and a retanning plant answer that question.
+When monthly spending went up, did we produce more, spend more per kilogram, or both? I used AI to help write the code and checked the results against Excel records from the tanning and retanning plants.
 
 I specialize in applied statistics and minor in mathematics. In my undergraduate research, I study how bias in decision systems affects evaluation metrics and whether constrained optimization can reduce that bias while maintaining similar performance.
 
 I plan to pursue a master’s in industrial engineering. I’d love to hear from planners and analysts who use anomaly detection to spot unusual orders and decide when to adjust a production schedule.
 
-[Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF, January 2027)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
+[Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_resume.pdf)
 
 ## Manufacturing cost analysis
 
@@ -45,7 +45,7 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 
 **Selected coursework** · Introduction to Data Mining, Advanced Machine Learning, Neural Networks and Deep Learning, Database and AI, Numerical Linear Algebra, Introduction to Mathematical Statistics and Introduction to Stochastic Processes.
 
-## Research and project experience
+## Academic projects · January 2027 edition
 
 ### Undergraduate Research Assistant
 
@@ -62,7 +62,7 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 
 - Investigate popularity bias in movie recommendations for 942 viewers by comparing how often films in each popularity decile appear in ranked lists.
 - Evaluate training penalties and post-training reranking across five matched runs. Use constrained optimization to reduce popularity bias with a target of retaining at least 99% of baseline ranking quality on validation data.
-- Assess changes in ranking quality and film exposure on test data using paired bootstrap confidence intervals. Apply an exploratory statistical test to compare viewer-level gains and losses in exposure to less popular films.
+- Assess changes in ranking quality and film exposure on test data using paired bootstrap confidence intervals. Apply exploratory statistical tests to compare viewer-level gains in exposure to less popular films.
 
 ### FoodBridge, George Hacks at George Washington University
 
