@@ -8,7 +8,7 @@ I specialize in applied statistics and minor in mathematics. In my undergraduate
 
 I plan to pursue a master’s in industrial engineering. I’d love to hear from planners and analysts who use anomaly detection to spot unusual orders and decide when to adjust a production schedule.
 
-[Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
+[Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF, January 2027)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
 
 ## Manufacturing cost analysis
 
@@ -49,10 +49,12 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 
 ### Undergraduate Research Assistant
 
-**American University, Kogod School of Business · Starts Jan 2027**
+**American University, Kogod School of Business · Jan 2027 – Present**
 
-- Proposed an AI project in production planning to compare packaging schedules for products on one line.
-- Specified SQL queries to assess line capacity, changeover times and batch sizes. Outlined how semantic search in a vector database could identify similar production delays.
+*January 2027 research plan*
+
+- Design an AI project in production planning to compare packaging schedules for products on one line.
+- Specify SQL queries to assess line capacity, changeover times and batch sizes. Outline how semantic search in a vector database can identify similar production delays.
 
 [Manufacturing dataset](https://data.mendeley.com/datasets/wt4s58xwj3/4)
 
