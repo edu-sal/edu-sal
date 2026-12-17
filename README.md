@@ -2,13 +2,13 @@
 
 I’m a senior studying statistics at American University, specializing in applied statistics and minoring in mathematics.
 
-I use Python, R, SQL and Excel for data analysis and visualization. I’ve designed dashboards and presented findings to project teams.
+I use Python to analyze data and build dashboards. I’ve worked with machine learning and deep learning models. When I use AI to help write code, I check the results against the data I’m given.
 
 In my undergraduate research, I study how bias in decision systems affects evaluation metrics and whether constrained optimization can reduce that bias while maintaining similar performance.
 
 I’d like to connect with production planners, inventory managers, data analysts, and operations research analysts. I’m especially interested in how they spot unusual patterns in their data and decide what to produce when capacity is limited.
 
-[Costos demo](https://github.com/edu-sal/costos-dashboard) · [Interactive CV](https://github.com/edu-sal/interactive-cv-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
+[Costos demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado Resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_Liceaga_Resume.pdf)
 
 ## Costos · Manufacturing cost analysis
 
@@ -20,7 +20,7 @@ I’d like to connect with production planners, inventory managers, data analyst
 - Compared total spending and cost per kilogram across production batches.
 - Verified dashboard calculations and refined prompts for Codex, the primary coding assistant.
 - Analyzed manufacturing costs with Pareto (80/20) charts in Plotly and presented findings to stakeholders.
-- Prepare and deliver monthly Excel reports as a follow-up to the internship.
+- Use Python to analyze monthly costs from Excel files the team provides and flag incomplete reporting periods.
 
 ### How I check the numbers
 
@@ -40,16 +40,16 @@ Bachelor of Science in Statistics · Applied Statistics specialization, Mathemat
 
 ## Research and project experience
 
-### Undergraduate Project in Production Planning
+### AI Project in Production Planning
 
-**American University, Kogod School of Business · Department of Information Technology and Analytics · Jan 2027**
+**American University, Kogod School of Business · Jan 2027**
 
 - Developed a proposal to compare three packaging schedules for three products sharing one line. The study would assess how packaging orders early affects delivery delays and inventory costs.
 - Defined how SQL would flag orders outside scheduled time windows and weeks when demand exceeds capacity. A vector database would use semantic similarity to find notes about related delays.
 
 [Manufacturing dataset](https://data.mendeley.com/datasets/wt4s58xwj3/4) · 50 weeks of demand and capacity data
 
-### Undergraduate Research Assistant (Summer 2026) and Independent Research
+### Undergraduate Research Assistant
 
 **American University, Department of Mathematics and Statistics · May 2026 - Present**
 
