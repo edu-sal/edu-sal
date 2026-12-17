@@ -1,10 +1,10 @@
 # Eduardo Salgado-Liceaga
 
-I enjoy using Python and applied statistics to explain why manufacturing costs change. I’m looking for roles in production planning and inventory management where I can use anomaly detection to spot unusual demand.
+I enjoy using Python to explore data. When something doesn’t fit the pattern, I want to understand why. That’s what draws me to anomaly detection.
 
-I’m completing a statistics degree with a minor in mathematics and plan to pursue a master’s in industrial engineering.
+I study statistics at American University, with a focus on applied statistics and a minor in mathematics.
 
-During my internship, I built two dashboards and identified chemicals and water as the main drivers of a 9% rise in tanning cost per kilogram.
+I plan to pursue a master’s in industrial engineering. I’m looking for roles in production planning and inventory management.
 
 [Manufacturing dashboard demo](https://github.com/edu-sal/costos-dashboard) · [LinkedIn](https://www.linkedin.com/in/edu-sal/) · [Eduardo Salgado resume (PDF)](https://github.com/edu-sal/edu-sal/blob/main/Eduardo_Salgado_resume.pdf)
 
